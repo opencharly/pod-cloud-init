@@ -40,7 +40,7 @@ the upstream qcow2 and this candy is not needed.
 ## Layout
 
 - `charly.yml` — the `cloud-init` candy entity plus its `skill:` entity.
-- `.github/workflows/tag-on-merge.yml` — CalVer tag + `CHANGELOG/` on merge.
+- `.github/workflows/tag-on-merge.yml` — the CalVer tag at every merge commit.
 - `README.md` — this user overview.
 
 ## Related
